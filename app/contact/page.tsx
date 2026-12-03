@@ -1,0 +1,3 @@
+import Link from "next/link";
+export const metadata={title:"Contact ToolNest",description:"Contact the ToolNest team with questions, feedback, or correction requests."};
+export default function Contact(){return <main className="content"><Link href="/" className="muted">← Home</Link><h1>Contact</h1><p>We welcome feedback, bug reports, and suggestions for useful tools.</p><p>For now, contact the site owner at <strong>hello@YOUR-DOMAIN.com</strong>.</p><p className="notice">Before publishing, replace this placeholder with an email address that you actively monitor. Do not leave placeholder contact information on the live site.</p></main>}
